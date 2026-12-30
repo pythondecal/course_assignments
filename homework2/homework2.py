@@ -1,7 +1,7 @@
 # File: homework2.py
 
 # Your file path should look like:
-# python_decal_fa25/yourname/homework2/homework2.py
+# python_decal_sp27/yourname/homework2/homework2.py
 
 # Questions (Answer these in the homework2.py file as comments):
 
