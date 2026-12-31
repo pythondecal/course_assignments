@@ -42,6 +42,8 @@ targets = {
 # 1) Write a function that uses a loop to print the name of each star.
 # 2) Write a function that uses a loop to print the name of each star with its spectral type.
 # 3) Write a function that uses a conditional to find stars with magnitudes greater than 0.1 mag.
-# 4) Look up another target, add all the necessary information to the targets list. 
-# 5) Write a function that finds the brightest star whose Declination is closest to 20°.
+# 4) Look up another target, add all the necessary information to the targets dictionary.
+# 5) Write a function that finds the star whose Declination is closest to 20°.
+#    Hint: Declinations are strings, so use slicing to get the degrees.
+#    For example, int("+38° 47′ 01″"[1:3]) gives 38. Don't forget the sign!
 # 6) What is your favorite constellation?
